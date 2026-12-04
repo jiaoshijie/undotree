@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "runtime": {
+    "version": "LuaJIT"
+  },
+  "workspace": {
+    "library": [
+      "$VIMRUNTIME"
+    ],
+    "checkThirdParty": "Disable"
+  },
+  "diagnostics": {
+    "neededFileStatus": {
+      "deprecated": "Any!"
+    },
+    "severity": {
+      "deprecated": "Warning!"
+    },
+    "unusedLocalExclude": ["_*"]
+  }
+}
